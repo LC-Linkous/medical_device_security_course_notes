@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this material, please cite the accompanying paper."
+title: "Medical Device Security Course Notes"
+type: software
+authors:
+  - family-names: Linkous
+    given-names: Lauren
+repository-code: "https://github.com/LC-Linkous/medical_device_security_course_notes"
+license: CC-BY-NC-4.0
+preferred-citation:
+  type: conference-paper
+  title: "Teaching Device Security Through Physical Testbeds: A Hands-on Approach to Engineering Education and Workforce Development"
+  authors:
+    - family-names: Linkous
+      given-names: Lauren
+    - family-names: Karincic
+      given-names: Erwin
+    - family-names: Topsakal
+      given-names: Erdem
+  conference:
+    name: "2026 ASEE Annual Conference & Exposition"
+    city: Charlotte
+    region: NC
+    country: US
+  month: 6
+  year: 2026

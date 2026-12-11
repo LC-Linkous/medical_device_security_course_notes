@@ -69,17 +69,19 @@ The following modules are planned. This list is updated as material is released.
 
 | Module | Topic |
 | --- | --- |
-| 0 | Reading a Research Paper |
-| 1 | Arduino Traffic Light State Machine |
-| 2 | Serial Debug & Interfacing (Introduction) |
-| 3 | Firmware Extraction (Process Introduction) |
-| 4 | Bash, Boot & Abstraction Layers |
-| 5 | JTAG Interfacing & Pin Identification |
-| 6 | Device Disassembly & Hardware Analysis |
-| 7 | Wireless Communication & SDRs |
-| 8 | Simulate & Build a Patch Antenna |
-| 9 | Machine Learning for RF/Device Data |
-| 10 | Example Project: ExampleCam200 |
+| 0 | [Reading a Research Paper](modules/module_0_research_paper/) |
+| 1 | [Arduino Traffic Light State Machine](modules/module_1_state_machine/) |
+| 2 | [Serial Debug & Interfacing (Introduction)](modules/module_2_serial_intro/) |
+| 3 | [Firmware Extraction (Process Introduction)](modules/module_3_firmware_intro/) |
+| 4 | [Bash, Boot & Abstraction Layers](modules/module_4_bash/) |
+| 5 | [JTAG Interfacing & Pin Identification](modules/module_5_jtag/) |
+| 6 | [Device Disassembly & Hardware Analysis](modules/module_6_disassembly/) |
+| 7 | [Wireless Communication & SDRs](modules/module_7_wireless/) |
+| 8 | [Simulate & Build a Patch Antenna](modules/module_8_patch_antenna/) |
+| 9 | [Machine Learning for RF/Device Data](modules/module_9_ml_for_rf/) |
+| 10 | [Example Project: ExampleCam200](modules/module_10_example_project/) |
+
+General reference pages that apply across modules (safety, disclosure, security and networking basics) are in [`docs/`](docs/).
 
 **Modules 1, 3, and 4 build on the same Arduino.** The state machine from Module 1 becomes the device under test for firmware extraction in Module 3, and its bootloader is modified in Module 4.
 
@@ -164,7 +166,6 @@ Browser front ends for common bench instruments.
 | nanoVNA Web | [demo](https://lc-linkous.github.io/nanovna-web/) | [source](https://github.com/LC-Linkous/nanovna-web) |
 | tinySA Web | [demo](https://lc-linkous.github.io/tinysa-web/) | [source](https://github.com/LC-Linkous/tinysa-web) |
 
-
 ## Related Resources
 
 ### Public Software & Packages
@@ -177,7 +178,7 @@ Publicly released software created to support this course and similar courses.
 | --- | --- | --- | --- |
 | [tsapython](https://pypi.org/project/tsapython/) | `pip install tsapython` | [tinySA_python](https://github.com/LC-Linkous/tinySA_python) | tinySA Web |
 | [nvnapython](https://pypi.org/project/nvnapython/) | `pip install nvnapython` | [nanoVNA_python](https://github.com/LC-Linkous/nanoVNA_python) | nanoVNA Web |
-| [hackrfpy](https://pypi.org/project/hackrfpy/) | `pip install hackrfpy` | [hackRF_python](https://github.com/LC-Linkous/hackRF_python) | hackrf-web |
+| [hackrfpy](https://pypi.org/project/hackrfpy/) | `pip install hackrfpy` | [hackRF_python](https://github.com/LC-Linkous/hackRF_python) | — |
 
 #### Signal Processing
 
@@ -219,7 +220,7 @@ These materials teach offensive and defensive security techniques against medica
 - Wireless experiments on medical devices are conducted only in anechoic chambers or shielded environments.
 - Some topics are deliberately not published here. Memory retention is discussed conceptually, but step-by-step memory-dump tutorials are not provided, and neither are methods for detecting devices from their unintentional RF emissions.
 
-Anyone adapting these materials should set up equivalent ethical and safety guardrails. **Never test against devices in clinical use, or on devices or networks you do not own or have explicit permission to work with.**
+More detail is in [Safety & Ethics](docs/safety_and_ethics.md) and [Responsible Disclosure](docs/responsible_disclosure.md). Anyone adapting these materials should set up equivalent ethical and safety guardrails. **Never test against devices in clinical use, or on devices or networks you do not own or have explicit permission to work with.**
 
 ## How to Cite
 

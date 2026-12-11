@@ -1,0 +1,54 @@
+<svg viewBox="0 0 720 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Firmware extraction setup</title>
+  <desc id="desc">A laptop runs the extraction tools from VS Code, calling command-line tools such as AVRDUDE or flashrom through Python's subprocess. It connects over USB serial to an interface or debug board, which connects through its pins or GPIO to the device under test over UART, JTAG, SWD, or SPI. On the device under test, the connection lands on chips, pins, pads, traces, or connectors.</desc>
+  <style>
+    .lbl{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:13px;fill:#dce8f5}
+    .hd{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:10px;fill:#7286a0;letter-spacing:.14em}
+    .sub{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:10px;fill:#7286a0}
+    .wire{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace;font-size:10px;fill:#ffb454}
+  </style>
+
+  <rect x="0" y="0" width="720" height="300" rx="10" fill="#0c1220"/>
+
+  <!-- laptop -->
+  <rect x="20" y="40" width="200" height="220" rx="8" fill="#141d2c" stroke="#43c6e8"/>
+  <text x="36" y="62" class="hd">LAPTOP</text>
+  <rect x="36" y="76" width="168" height="168" rx="6" fill="#0e1420" stroke="#223149"/>
+  <text x="50" y="98" class="lbl">VS Code</text>
+  <rect x="50" y="112" width="140" height="56" rx="5" fill="#141d2c" stroke="#223149"/>
+  <text x="120" y="135" text-anchor="middle" class="sub">Python scripts call</text>
+  <text x="120" y="151" text-anchor="middle" class="sub">CLI tools (subprocess)</text>
+  <rect x="50" y="178" width="140" height="56" rx="5" fill="#141d2c" stroke="#223149"/>
+  <text x="120" y="201" text-anchor="middle" class="sub">AVRDUDE / flashrom</text>
+  <text x="120" y="217" text-anchor="middle" class="sub">read or write the chip</text>
+
+  <!-- laptop to interface board -->
+  <line x1="220" y1="150" x2="300" y2="150" stroke="#43c6e8" stroke-width="2"/>
+  <text x="260" y="140" text-anchor="middle" class="wire">USB</text>
+  <text x="260" y="168" text-anchor="middle" class="sub">serial</text>
+
+  <!-- interface board -->
+  <rect x="300" y="95" width="140" height="110" rx="8" fill="#141d2c" stroke="#b18cff"/>
+  <text x="370" y="120" text-anchor="middle" class="hd">INTERFACE /</text>
+  <text x="370" y="135" text-anchor="middle" class="hd">DEBUG BOARD</text>
+  <text x="370" y="162" text-anchor="middle" class="sub">e.g. a second Arduino</text>
+  <text x="370" y="177" text-anchor="middle" class="sub">running ArduinoISP</text>
+
+  <!-- interface board to DUT -->
+  <line x1="440" y1="150" x2="520" y2="150" stroke="#ffb454" stroke-width="2"/>
+  <text x="480" y="140" text-anchor="middle" class="wire">pins / GPIO</text>
+  <text x="480" y="172" text-anchor="middle" class="sub">UART</text>
+  <text x="480" y="186" text-anchor="middle" class="sub">JTAG · SWD</text>
+  <text x="480" y="200" text-anchor="middle" class="sub">SPI · ...</text>
+
+  <!-- DUT -->
+  <rect x="520" y="70" width="180" height="160" rx="8" fill="#141d2c" stroke="#ffb454"/>
+  <text x="610" y="95" text-anchor="middle" class="hd">DEVICE UNDER TEST</text>
+  <text x="540" y="125" class="lbl">Target interfaces:</text>
+  <text x="548" y="150" class="sub">· chips</text>
+  <text x="548" y="168" class="sub">· pins / pads / GPIO</text>
+  <text x="548" y="186" class="sub">· traces</text>
+  <text x="548" y="204" class="sub">· connectors</text>
+
+  <text x="360" y="285" text-anchor="middle" class="sub">In this module the device under test is the Module 1 Arduino.</text>
+</svg>
